@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperature Converter | OIBSIP Task 3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <h1>Temperature Converter</h1>
+    <p class="subtitle">Convert between Celsius, Fahrenheit, and Kelvin</p>
+
+    <div class="input-group">
+      <label for="tempInput">Enter Temperature</label>
+      <input type="text" id="tempInput" placeholder="e.g. 25 or -10.5" />
+    </div>
+
+    <div class="row">
+      <div class="input-group">
+        <label for="fromUnit">From</label>
+        <select id="fromUnit">
+          <option value="C">Celsius (°C)</option>
+          <option value="F">Fahrenheit (°F)</option>
+          <option value="K">Kelvin (K)</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="toUnit">To</label>
+        <select id="toUnit">
+          <option value="F">Fahrenheit (°F)</option>
+          <option value="C">Celsius (°C)</option>
+          <option value="K">Kelvin (K)</option>
+        </select>
+      </div>
+    </div>
+
+    <button id="convertBtn">Convert</button>
+
+    <p id="errorMsg" class="error"></p>
+
+    <div id="resultBox" class="result-box hidden">
+      <p class="result-label">Converted Value</p>
+      <h2 id="mainResult">--</h2>
+      <p id="allResults" class="sub-result"></p>
+    </div>
+
+    <footer>Built by Rounak Yadav • OIBSIP Level 1 Task 3</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
